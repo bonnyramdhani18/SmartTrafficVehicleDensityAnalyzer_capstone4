@@ -27,5 +27,5 @@ Aplikasi deteksi objek kendaraan dan analisis kepadatan lalu lintas berbasis **C
 └── README.md                
 
 ## Link Streamlit & Video
-Streamlit :
-Video     :
+Streamlit : https://smarttraffic.streamlit.app
+Video     : https://drive.google.com/file/d/1EXpgPypXlfCZDILXtCKwXehy6mXh3X-X/view?usp=sharing
